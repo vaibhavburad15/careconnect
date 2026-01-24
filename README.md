@@ -4,7 +4,7 @@
 
 **CareConnect** is an intelligent healthcare support web application designed for **Jarurat Care NGO**. It streamlines patient support requests, volunteer management, and healthcare operations using AI-powered automation and chatbot capabilities.
 
-### Developed for IIT Bombay Full Stack Developer Internship Application
+### Developed for Jarurat Care NGO Full Stack Developer Internship Application
 
 ---
 
