@@ -10,6 +10,7 @@
     "dev:full": "concurrently \"npm run dev\" \"npm run client\" \"cd python-ai && python app.py\"",
     "install:all": "npm install && cd frontend && npm install && cd ../python-ai && pip install -r requirements.txt",
     "build": "cd frontend && npm run build",
+    "postinstall": "cd frontend && npm install",
     "test": "jest --coverage",
     "lint": "eslint backend/"
   },
